@@ -20,6 +20,14 @@ const contents = [
 
 const timeline = [
   {
+    date: "20 November 2026",
+    title: "Daily backups follow the same deletion limits",
+    items: [
+      "Stoatmod now makes a daily backup of its databases and settings. Each backup is deleted after 14 days, and message content that would pass the 30-day limit before the backup is deleted is removed from the backup when it is made, so a backup never keeps message content longer than the live data.",
+      "Backups are stored on the Stoatmod server itself, can only be read by the server administrator, and cannot be downloaded from the website.",
+    ],
+  },
+  {
     date: "19 November 2026",
     title: "Other bots moved to their own page",
     items: [
