@@ -23,6 +23,7 @@
 .page.page :global(.docs-content>section>.section-number){font-size:10px;line-height:1.5}
 .page.page :global(.permission-grid){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:0;margin-top:25px}
 .page.page :global(.permission-grid span){display:flex;align-items:center;min-height:62px;padding:15px;border:1px solid var(--line);background:var(--panel);font-size:12px;font-weight:550;line-height:1.5}
+.page.page :global(.docs-optional-permission){margin:22px 0 0;font-size:14px;line-height:1.7}
 .page.page :global(.docs-note){margin:24px 0;padding:20px 24px;border-left:2px solid var(--ink);background:var(--paper);color:var(--ink);font-size:13px}
 .page.page :global(.docs-note p){margin:10px 0 0;font-size:13px;line-height:1.8;color:var(--muted)}
 .page.page :global(.docs-inline-link){font-size:12px;color:var(--ink);text-underline-offset:4px}

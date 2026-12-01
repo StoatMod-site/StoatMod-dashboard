@@ -1,0 +1,14 @@
+[
+ "Stoatmod works without these and they never count as missing, but each one adds detail.",
+ "Optional: View Audit Logs",
+ "Stoatmod logs channel moves, channel deletions and nickname changes in the log channel. Stoat only reveals who made those changes through the server audit log, and reading it needs the View Audit Logs permission.",
+ "Without it, those entries are still posted but name the moderator as unknown. ~setup lists it under Optional permissions and never counts it as a setup issue.",
+ "Server changes in the log channel",
+ "Channel moved: the channel, its old and new category and position, and who moved it.",
+ "Channel deleted: the channel name and category, and who deleted it.",
+ "Nickname changed: the member, the old and new nickname, and who changed it.",
+ "Showing who made a change needs the optional View Audit Logs permission. Without it, the entry is still posted.",
+ "Channel moves, channel deletions and nickname changes are always logged. To show who made each change, also give Stoatmod the optional permission",
+ "View Audit Logs",
+ "show who moved or deleted channels and changed nicknames in the log channel"
+]

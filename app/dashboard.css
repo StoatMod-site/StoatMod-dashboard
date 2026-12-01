@@ -862,6 +862,8 @@ html[data-theme="dark"] :where(.appeal-case-record,.appeal-response-card,.appeal
 .onboarding-permissions li{display:grid;gap:.2rem;padding:.72rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--surface-soft)}
 .onboarding-permissions li b{font-size:.7rem}.onboarding-permissions li b span{display:inline-grid;width:20px;height:20px;place-items:center;margin-right:.3rem;border-radius:50%;background:var(--danger);color:#fff;font-size:.6rem}
 .onboarding-permissions li.ok b span{background:var(--success)}
+.onboarding-permissions li.optional b span{border:1px solid var(--line-strong);background:var(--surface-raised);color:var(--ink)}
+.onboarding-optional-note{margin:.9rem 0 .5rem;color:var(--muted);font-size:.66rem;line-height:1.45}.onboarding-optional-note b{margin-right:.35rem;color:var(--ink);font-size:.66rem;text-transform:uppercase}
 .onboarding-permissions li>span{padding-left:1.8rem;color:var(--muted);font-size:.61rem;line-height:1.45}
 .onboarding-channel-card{display:grid;gap:.55rem;padding:1.2rem;border:1px solid var(--line);border-radius:14px;background:var(--surface-soft);font-size:.66rem;font-weight:850;text-transform:uppercase}
 .onboarding-channel-card select{width:100%;padding:.85rem;border:1px solid var(--line-strong);border-radius:9px;background:var(--surface-raised);color:var(--ink)}

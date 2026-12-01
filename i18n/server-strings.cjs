@@ -58,8 +58,10 @@ for (const [name, file] of files) {
 const botFile = files.find(([name]) => name === 'bot.py')[1];
 if (fs.existsSync(botFile)) {
   const bot = fs.readFileSync(botFile, 'utf8');
-  const block = /SERVER_PERMISSION_REQUIREMENTS\s*=\s*\(([\s\S]*?)\n\)/.exec(bot);
-  if (block) for (const m of block[1].matchAll(/"[a-z_]+",\s*"([^"]+)",\s*"([^"]+)"/g)) { for (const t of [m[2]]) if (!found.has(t)) found.set(t, { text: t, line: 0, file: 'bot.py' }); }
+  for (const name of ['SERVER_PERMISSION_REQUIREMENTS', 'OPTIONAL_SERVER_PERMISSIONS']) {
+    const block = new RegExp(`${name}\\s*=\\s*\\(([\\s\\S]*?)\\n\\)`).exec(bot);
+    if (block) for (const m of block[1].matchAll(/"[a-z_]+",\s*"([^"]+)",\s*"([^"]+)"/g)) { for (const t of [m[2]]) if (!found.has(t)) found.set(t, { text: t, line: 0, file: 'bot.py' }); }
+  }
 }
 const snapshot = path.join(__dirname, 'api-strings.json');
 if (!found.size && fs.existsSync(snapshot)) {

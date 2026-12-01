@@ -1,1097 +1,1507 @@
 [
  {
   "text": "Enter a fresh dashboard code to continue.",
-  "line": 295,
+  "line": 299,
   "file": "api/server.py"
  },
  {
   "text": "Your dashboard session has expired.",
-  "line": 298,
+  "line": 302,
   "file": "api/server.py"
  },
  {
   "text": "The server owner has revoked your dashboard access.",
-  "line": 303,
+  "line": 307,
   "file": "api/server.py"
  },
  {
   "text": "Only the server owner can manage dashboard access.",
-  "line": 312,
+  "line": 316,
   "file": "api/server.py"
  },
  {
   "text": "The security token is missing or invalid.",
-  "line": 321,
+  "line": 325,
   "file": "api/server.py"
  },
  {
   "text": "Enter a valid 26-character Stoat user ID.",
-  "line": 327,
+  "line": 331,
   "file": "api/server.py"
  },
  {
   "text": "Too many attempts. Wait five minutes and try again.",
-  "line": 356,
-  "file": "api/server.py"
- },
- {
-  "text": "A JSON request body is required.",
   "line": 362,
   "file": "api/server.py"
  },
  {
-  "text": "Enter the eight-character code sent by the bot.",
-  "line": 365,
-  "file": "api/server.py"
- },
- {
-  "text": "That code is invalid, expired, or already used.",
+  "text": "A JSON request body is required.",
   "line": 368,
   "file": "api/server.py"
  },
  {
+  "text": "Enter the eight-character code sent by the bot.",
+  "line": 371,
+  "file": "api/server.py"
+ },
+ {
+  "text": "That code is invalid, expired, or already used.",
+  "line": 374,
+  "file": "api/server.py"
+ },
+ {
   "text": "A valid notification cursor is required.",
-  "line": 513,
+  "line": 519,
   "file": "api/server.py"
  },
  {
   "text": "Enter a valid Stoat user ID.",
-  "line": 533,
-  "file": "api/server.py"
- },
- {
-  "text": "The server owner always has dashboard access.",
-  "line": 535,
-  "file": "api/server.py"
- },
- {
-  "text": "Choose a non-bot member of this server.",
   "line": 539,
   "file": "api/server.py"
  },
  {
+  "text": "The server owner always has dashboard access.",
+  "line": 541,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Choose a non-bot member of this server.",
+  "line": 545,
+  "file": "api/server.py"
+ },
+ {
   "text": "The server owner cannot revoke their own access.",
-  "line": 564,
+  "line": 570,
   "file": "api/server.py"
  },
  {
   "text": "That user does not have dashboard access.",
-  "line": 568,
+  "line": 574,
   "file": "api/server.py"
  },
  {
   "text": "That user is not blocked from the dashboard.",
-  "line": 593,
+  "line": 599,
   "file": "api/server.py"
  },
  {
   "text": "The server description must be between 20 and 500 characters.",
-  "line": 634,
+  "line": 640,
   "file": "api/server.py"
  },
  {
   "text": "Server information must be 1,500 characters or fewer.",
-  "line": 636,
+  "line": 642,
   "file": "api/server.py"
  },
  {
   "text": "Member not found in this server snapshot.",
-  "line": 809,
+  "line": 820,
   "file": "api/server.py"
  },
  {
   "text": "Choose warn, mute, kick, or ban.",
-  "line": 837,
+  "line": 848,
   "file": "api/server.py"
  },
  {
   "text": "Enter a reason between 3 and 1,000 characters.",
-  "line": 839,
-  "file": "api/server.py"
- },
- {
-  "text": "Mute duration must be a whole number of seconds.",
   "line": 850,
   "file": "api/server.py"
  },
  {
+  "text": "Mute duration must be a whole number of seconds.",
+  "line": 861,
+  "file": "api/server.py"
+ },
+ {
   "text": "Mute duration must be between one minute and four weeks.",
-  "line": 852,
+  "line": 863,
   "file": "api/server.py"
  },
  {
   "text": "Enter a valid eight-character case reference.",
-  "line": 870,
+  "line": 881,
   "file": "api/server.py"
  },
  {
   "text": "Case not found in this server.",
-  "line": 880,
+  "line": 891,
   "file": "api/server.py"
  },
  {
   "text": "A valid case entry form is required.",
-  "line": 892,
+  "line": 903,
   "file": "api/server.py"
  },
  {
   "text": "A JSON object is required.",
-  "line": 895,
+  "line": 906,
   "file": "api/server.py"
  },
  {
   "text": "Add no more than {0} evidence images.",
-  "line": 910,
+  "line": 921,
   "file": "api/server.py"
  },
  {
   "text": "Each evidence image must be 4 MB or smaller.",
-  "line": 914,
+  "line": 925,
   "file": "api/server.py"
  },
  {
   "text": "Evidence images must be 8 MB or smaller in total.",
-  "line": 918,
+  "line": 929,
   "file": "api/server.py"
  },
  {
   "text": "An evidence image filename is invalid.",
-  "line": 922,
+  "line": 933,
   "file": "api/server.py"
  },
  {
   "text": "unsupported image format",
-  "line": 930,
+  "line": 941,
   "file": "api/server.py"
  },
  {
   "text": "unsafe image dimensions",
-  "line": 932,
+  "line": 943,
   "file": "api/server.py"
  },
  {
   "text": "Evidence files must be valid PNG, JPEG, WebP, or GIF images.",
-  "line": 936,
+  "line": 947,
   "file": "api/server.py"
  },
  {
   "text": "Choose note or evidence.",
-  "line": 952,
+  "line": 963,
   "file": "api/server.py"
  },
  {
   "text": "Images can only be attached to evidence entries.",
-  "line": 954,
+  "line": 965,
   "file": "api/server.py"
  },
  {
   "text": "Enter a valid evidence image ID.",
-  "line": 997,
+  "line": 1008,
   "file": "api/server.py"
  },
  {
   "text": "Evidence image not found.",
-  "line": 1005,
+  "line": 1048,
   "file": "api/server.py"
  },
  {
   "text": "Case not found in this server or already removed.",
-  "line": 1082,
+  "line": 1125,
   "file": "api/server.py"
  },
  {
   "text": "Announcement not found.",
-  "line": 1099,
+  "line": 1142,
   "file": "api/server.py"
  },
  {
   "text": "Too many appeal attempts. Wait five minutes and try again.",
-  "line": 1114,
+  "line": 1157,
   "file": "api/server.py"
  },
  {
   "text": "Agree to the privacy policy and appeal processing before submitting.",
-  "line": 1137,
+  "line": 1180,
   "file": "api/server.py"
  },
  {
   "text": "The appeal privacy notice has changed. Refresh and review it before agreeing.",
-  "line": 1140,
+  "line": 1183,
   "file": "api/server.py"
  },
  {
   "text": "Choose whether to permit AI improvement using the separate checkbox.",
-  "line": 1149,
+  "line": 1192,
   "file": "api/server.py"
  },
  {
   "text": "Review the current AI-improvement notice before opting in.",
-  "line": 1151,
-  "file": "api/server.py"
- },
- {
-  "text": "The appeal credentials are invalid.",
-  "line": 1169,
-  "file": "api/server.py"
- },
- {
-  "text": "Enter the ten-character appeal code sent by the bot.",
-  "line": 1187,
-  "file": "api/server.py"
- },
- {
-  "text": "Enter your Stoat user ID.",
-  "line": 1189,
-  "file": "api/server.py"
- },
- {
-  "text": "The appeal code and user ID do not match an eligible case.",
   "line": 1194,
   "file": "api/server.py"
  },
  {
+  "text": "The appeal credentials are invalid.",
+  "line": 1212,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Enter the ten-character appeal code sent by the bot.",
+  "line": 1230,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Enter your Stoat user ID.",
+  "line": 1232,
+  "file": "api/server.py"
+ },
+ {
+  "text": "The appeal code and user ID do not match an eligible case.",
+  "line": 1237,
+  "file": "api/server.py"
+ },
+ {
   "text": "Your appeal must be between 20 and 2,000 characters.",
-  "line": 1227,
+  "line": 1270,
   "file": "api/server.py"
  },
  {
   "text": "This appeal has already been decided.",
-  "line": 1234,
+  "line": 1277,
   "file": "api/server.py"
  },
  {
   "text": "This appeal could not be submitted.",
-  "line": 1247,
+  "line": 1290,
   "file": "api/server.py"
  },
  {
   "text": "Your response must be between 3 and 4,000 characters.",
-  "line": 1285,
+  "line": 1328,
   "file": "api/server.py"
  },
  {
   "text": "Only open appeals accept follow-up information.",
-  "line": 1292,
+  "line": 1335,
   "file": "api/server.py"
  },
  {
   "text": "Notification enabled must be true or false.",
-  "line": 1370,
+  "line": 1413,
   "file": "api/server.py"
  },
  {
   "text": "A valid appeal and JSON request body are required.",
-  "line": 1384,
+  "line": 1427,
   "file": "api/server.py"
  },
  {
   "text": "Choose approved or denied.",
-  "line": 1388,
+  "line": 1431,
   "file": "api/server.py"
  },
  {
   "text": "The decision reason must be between 3 and 1,000 characters.",
-  "line": 1390,
+  "line": 1433,
   "file": "api/server.py"
  },
  {
   "text": "Appeal not found.",
-  "line": 1398,
+  "line": 1441,
   "file": "api/server.py"
  },
  {
   "text": "Only submitted, undecided appeals can be reviewed.",
-  "line": 1401,
+  "line": 1444,
   "file": "api/server.py"
  },
  {
   "text": "The information request must be between 3 and 2,000 characters.",
-  "line": 1421,
+  "line": 1464,
   "file": "api/server.py"
  },
  {
   "text": "Open appeal not found.",
-  "line": 1426,
+  "line": 1469,
   "file": "api/server.py"
  },
  {
   "text": "Choose a panel first.",
-  "line": 1470,
+  "line": 1513,
   "file": "api/server.py"
  },
  {
   "text": "Choose whether to remove panel grants.",
-  "line": 1472,
+  "line": 1515,
   "file": "api/server.py"
  },
  {
   "text": "Choose a question to preview.",
-  "line": 1519,
+  "line": 1562,
   "file": "api/server.py"
  },
  {
   "text": "Application not found.",
-  "line": 1561,
+  "line": 1604,
   "file": "api/server.py"
  },
  {
   "text": "The reason must be text.",
-  "line": 1574,
+  "line": 1617,
   "file": "api/server.py"
  },
  {
   "text": "Per-category policies must be a list.",
-  "line": 1609,
+  "line": 1652,
   "file": "api/server.py"
  },
  {
   "text": "A valid onboarding step is required.",
-  "line": 1649,
+  "line": 1692,
   "file": "api/server.py"
  },
  {
   "text": "The global owner cannot be reported for a global ban.",
-  "line": 1667,
+  "line": 1710,
   "file": "api/server.py"
  },
  {
   "text": "Report not found.",
-  "line": 1706,
+  "line": 1749,
   "file": "api/server.py"
  },
  {
   "text": "Choose an instruction embed channel from this server.",
-  "line": 1728,
-  "file": "api/server.py"
- },
- {
-  "text": "A valid report and JSON request body are required.",
-  "line": 1767,
-  "file": "api/server.py"
- },
- {
-  "text": "Add a note between 3 and 4,000 characters.",
   "line": 1771,
   "file": "api/server.py"
  },
  {
+  "text": "A valid report and JSON request body are required.",
+  "line": 1810,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Add a note between 3 and 4,000 characters.",
+  "line": 1814,
+  "file": "api/server.py"
+ },
+ {
   "text": "Open report not found.",
-  "line": 1778,
+  "line": 1821,
   "file": "api/server.py"
  },
  {
   "text": "Choose request_information, resolved, or dismissed.",
-  "line": 1788,
-  "file": "api/server.py"
- },
- {
-  "text": "Automation name must be at least two characters.",
-  "line": 1827,
-  "file": "api/server.py"
- },
- {
-  "text": "Choose a supported automation trigger.",
-  "line": 1829,
-  "file": "api/server.py"
- },
- {
-  "text": "Keyword automations require a keyword.",
   "line": 1831,
   "file": "api/server.py"
  },
  {
-  "text": "Choose a supported automation action.",
-  "line": 1834,
+  "text": "Automation name must be at least two characters.",
+  "line": 1866,
   "file": "api/server.py"
  },
  {
-  "text": "Automation action settings must be an object.",
-  "line": 1836,
-  "file": "api/server.py"
- },
- {
-  "text": "Condition mode must be all or any.",
-  "line": 1838,
-  "file": "api/server.py"
- },
- {
-  "text": "Automations support up to ten additional conditions.",
-  "line": 1840,
-  "file": "api/server.py"
- },
- {
-  "text": "Choose a supported automation condition.",
-  "line": 1850,
-  "file": "api/server.py"
- },
- {
-  "text": "Every automation condition requires a value.",
-  "line": 1854,
-  "file": "api/server.py"
- },
- {
-  "text": "Numeric automation conditions are outside the supported range.",
-  "line": 1858,
-  "file": "api/server.py"
- },
- {
-  "text": "Automations require between one and eight ordered actions.",
-  "line": 1864,
-  "file": "api/server.py"
- },
- {
-  "text": "Automation actions must be objects.",
+  "text": "Choose a supported automation trigger.",
   "line": 1868,
   "file": "api/server.py"
  },
  {
+  "text": "Keyword automations require a keyword.",
+  "line": 1870,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Choose a supported automation action.",
+  "line": 1873,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Automation action settings must be an object.",
+  "line": 1875,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Condition mode must be all or any.",
+  "line": 1877,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Automations support up to ten additional conditions.",
+  "line": 1879,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Choose a supported automation condition.",
+  "line": 1889,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Every automation condition requires a value.",
+  "line": 1893,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Numeric automation conditions are outside the supported range.",
+  "line": 1897,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Automations require between one and eight ordered actions.",
+  "line": 1903,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Automation actions must be objects.",
+  "line": 1907,
+  "file": "api/server.py"
+ },
+ {
   "text": "Timeout must be between one minute and four weeks.",
-  "line": 1876,
+  "line": 1915,
   "file": "api/server.py"
  },
  {
   "text": "This automation action requires a message or reason.",
-  "line": 1881,
-  "file": "api/server.py"
- },
- {
-  "text": "Automation not found.",
   "line": 1920,
   "file": "api/server.py"
  },
  {
+  "text": "Automation not found.",
+  "line": 1959,
+  "file": "api/server.py"
+ },
+ {
   "text": "No actions will be sent. This is a dry run.",
-  "line": 2044,
+  "line": 2083,
   "file": "api/server.py"
  },
  {
   "text": "Individual activity leaderboards have been removed.",
-  "line": 2074,
+  "line": 2113,
   "file": "api/server.py"
  },
  {
   "text": "scope must be server or global",
-  "line": 2078,
+  "line": 2117,
   "file": "api/server.py"
  },
  {
   "text": "Polls require between two and eight options.",
-  "line": 2086,
+  "line": 2125,
   "file": "api/server.py"
  },
  {
   "text": "Every poll option needs a label and emoji.",
-  "line": 2097,
+  "line": 2136,
   "file": "api/server.py"
  },
  {
   "text": "Every poll option must use a different emoji.",
-  "line": 2100,
+  "line": 2139,
   "file": "api/server.py"
  },
  {
   "text": "A poll request must be an object.",
-  "line": 2110,
-  "file": "api/server.py"
- },
- {
-  "text": "Quorum and reminder values must be whole numbers.",
-  "line": 2127,
-  "file": "api/server.py"
- },
- {
-  "text": "Poll schedule and closing time must be valid dates.",
-  "line": 2133,
-  "file": "api/server.py"
- },
- {
-  "text": "Choose a channel, a question, and between two and eight options.",
   "line": 2149,
   "file": "api/server.py"
  },
  {
+  "text": "Quorum and reminder values must be whole numbers.",
+  "line": 2166,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Poll schedule and closing time must be valid dates.",
+  "line": 2172,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Choose a channel, a question, and between two and eight options.",
+  "line": 2188,
+  "file": "api/server.py"
+ },
+ {
   "text": "Poll page and page size must be whole numbers.",
-  "line": 2195,
+  "line": 2234,
   "file": "api/server.py"
  },
  {
   "text": "Poll not found.",
-  "line": 2223,
+  "line": 2262,
   "file": "api/server.py"
  },
  {
   "text": "A poll template request must be an object.",
-  "line": 2239,
+  "line": 2278,
   "file": "api/server.py"
  },
  {
   "text": "Template names must be at least two characters.",
-  "line": 2257,
+  "line": 2296,
   "file": "api/server.py"
  },
  {
   "text": "Poll questions must be at least three characters.",
-  "line": 2259,
+  "line": 2298,
   "file": "api/server.py"
  },
  {
   "text": "The selected voting role is not in this server.",
-  "line": 2261,
+  "line": 2300,
   "file": "api/server.py"
  },
  {
   "text": "Poll quorum is outside the supported range.",
-  "line": 2263,
+  "line": 2302,
   "file": "api/server.py"
  },
  {
   "text": "Choose a supported poll reminder.",
-  "line": 2265,
+  "line": 2304,
   "file": "api/server.py"
  },
  {
   "text": "Poll template not found.",
-  "line": 2289,
+  "line": 2328,
   "file": "api/server.py"
  },
  {
   "text": "{0} must be true or false.",
-  "line": 2404,
+  "line": 2443,
   "file": "api/server.py"
  },
  {
   "text": "Every spam-protection setting is required.",
-  "line": 2417,
-  "file": "api/server.py"
- },
- {
-  "text": "{0} must be a number.",
-  "line": 2432,
-  "file": "api/server.py"
- },
- {
-  "text": "{0} must be a whole number.",
-  "line": 2444,
-  "file": "api/server.py"
- },
- {
-  "text": "Moderation threshold must be a number.",
-  "line": 2454,
-  "file": "api/server.py"
- },
- {
-  "text": "Moderation threshold must be between 0 and 1.",
   "line": 2456,
   "file": "api/server.py"
  },
  {
+  "text": "{0} must be a number.",
+  "line": 2471,
+  "file": "api/server.py"
+ },
+ {
+  "text": "{0} must be a whole number.",
+  "line": 2483,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Moderation threshold must be a number.",
+  "line": 2493,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Moderation threshold must be between 0 and 1.",
+  "line": 2495,
+  "file": "api/server.py"
+ },
+ {
   "text": "Server history retention settings have been removed. Refresh the dashboard.",
-  "line": 2460,
+  "line": 2499,
   "file": "api/server.py"
  },
  {
   "text": "Warning expiry must be Never, 7, 30, 90, 180, or 365 days.",
-  "line": 2468,
+  "line": 2507,
   "file": "api/server.py"
  },
  {
   "text": "Choose a text channel from this server.",
-  "line": 2479,
-  "file": "api/server.py"
- },
- {
-  "text": "Warning thresholds must be whole numbers.",
-  "line": 2489,
-  "file": "api/server.py"
- },
- {
-  "text": "Penalty rules must be a list.",
-  "line": 2505,
-  "file": "api/server.py"
- },
- {
-  "text": "Configure between one and twelve penalty stages.",
-  "line": 2511,
-  "file": "api/server.py"
- },
- {
-  "text": "Penalty thresholds must be unique from 1 to 100.",
   "line": 2518,
   "file": "api/server.py"
  },
  {
+  "text": "Warning thresholds must be whole numbers.",
+  "line": 2528,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Penalty rules must be a list.",
+  "line": 2544,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Configure between one and twelve penalty stages.",
+  "line": 2550,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Penalty thresholds must be unique from 1 to 100.",
+  "line": 2557,
+  "file": "api/server.py"
+ },
+ {
   "text": "Choose timeout, kick, or ban.",
-  "line": 2520,
+  "line": 2559,
   "file": "api/server.py"
  },
  {
   "text": "Timeout duration must be from one minute to four weeks.",
-  "line": 2524,
+  "line": 2563,
   "file": "api/server.py"
  },
  {
   "text": "Moderation categories must be a valid list.",
-  "line": 2541,
+  "line": 2580,
   "file": "api/server.py"
  },
  {
   "text": "Unsupported moderation category: {0}",
-  "line": 2546,
+  "line": 2585,
   "file": "api/server.py"
  },
  {
   "text": "Automatic roles must be a list of at most 25 role IDs.",
-  "line": 2573,
+  "line": 2612,
   "file": "api/server.py"
  },
  {
   "text": "Each automatic role must be a valid Stoat role ID.",
-  "line": 2582,
+  "line": 2621,
   "file": "api/server.py"
  },
  {
   "text": "Each automatic role must exist in this server.",
-  "line": 2584,
+  "line": 2623,
   "file": "api/server.py"
  },
  {
   "text": "Exempt channels must be a list of at most 100 channel IDs.",
-  "line": 2602,
+  "line": 2641,
   "file": "api/server.py"
  },
  {
   "text": "Each exempt channel must exist in this server.",
-  "line": 2618,
+  "line": 2657,
   "file": "api/server.py"
  },
  {
   "text": "Exempt categories must be a list of at most 100 category IDs.",
-  "line": 2626,
+  "line": 2665,
   "file": "api/server.py"
  },
  {
   "text": "Each exempt category must exist in this server.",
-  "line": 2634,
+  "line": 2673,
   "file": "api/server.py"
  },
  {
   "text": "This verification link is invalid or expired.",
-  "line": 2721,
+  "line": 2760,
   "file": "api/server.py"
  },
  {
   "text": "Verification failed three times. Removal from the server is queued.",
-  "line": 2798,
+  "line": 2837,
   "file": "api/server.py"
  },
  {
   "text": "Verification failed. Attempt {0} of 3.",
-  "line": 2823,
+  "line": 2862,
   "file": "api/server.py"
  },
  {
   "text": "Agree to the privacy policy and verification processing before submitting.",
-  "line": 2845,
+  "line": 2884,
   "file": "api/server.py"
  },
  {
   "text": "The verification privacy notice has changed. Refresh and review it before agreeing.",
-  "line": 2847,
+  "line": 2886,
   "file": "api/server.py"
  },
  {
   "text": "Too many verification attempts. Try again later.",
-  "line": 2860,
+  "line": 2899,
   "file": "api/server.py"
  },
  {
   "text": "Browser CAPTCHA is not configured yet.",
-  "line": 2863,
+  "line": 2902,
   "file": "api/server.py"
  },
  {
   "text": "Browser CAPTCHA is temporarily unavailable. Try again later.",
-  "line": 2868,
+  "line": 2907,
   "file": "api/server.py"
  },
  {
   "text": "This application is no longer waiting for verification.",
-  "line": 2874,
+  "line": 2913,
   "file": "api/server.py"
  },
  {
   "text": "This verification link has already been used or expired.",
-  "line": 2876,
-  "file": "api/server.py"
- },
- {
-  "text": "This verification link has already been used.",
-  "line": 2883,
-  "file": "api/server.py"
- },
- {
-  "text": "Choose a 30 or 90 day history window.",
   "line": 2915,
   "file": "api/server.py"
  },
  {
-  "text": "Requests are being accepted normally.",
+  "text": "This verification link has already been used.",
   "line": 2922,
   "file": "api/server.py"
  },
  {
+  "text": "Choose a 30 or 90 day history window.",
+  "line": 2982,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Requests are being accepted normally.",
+  "line": 2989,
+  "file": "api/server.py"
+ },
+ {
   "text": "Waiting for the local model's first monitoring check.",
-  "line": 3014,
+  "line": 3081,
   "file": "api/server.py"
  },
  {
   "text": "Global report {0}",
-  "line": 3118,
+  "line": 3185,
   "file": "api/server.py"
  },
  {
   "text": "Missing token.",
-  "line": 3173,
+  "line": 3240,
   "file": "api/server.py"
  },
  {
   "text": "This report link has expired or is invalid.",
-  "line": 3178,
+  "line": 3245,
   "file": "api/server.py"
  },
  {
   "text": "Too many report attempts. Try again later.",
-  "line": 3207,
+  "line": 3274,
   "file": "api/server.py"
  },
  {
   "text": "This report link has expired.",
-  "line": 3219,
-  "file": "api/server.py"
- },
- {
-  "text": "Choose a valid report subject.",
-  "line": 3264,
-  "file": "api/server.py"
- },
- {
-  "text": "Global reports must identify a Stoat user.",
-  "line": 3266,
-  "file": "api/server.py"
- },
- {
-  "text": "A reason between 3 and 2,000 characters is required.",
-  "line": 3268,
-  "file": "api/server.py"
- },
- {
-  "text": "Report evidence or subject details are too long.",
-  "line": 3270,
-  "file": "api/server.py"
- },
- {
-  "text": "A target user ID is required for member reports.",
-  "line": 3272,
-  "file": "api/server.py"
- },
- {
-  "text": "Describe what you are reporting.",
-  "line": 3281,
-  "file": "api/server.py"
- },
- {
-  "text": "Your browser could not be verified.",
   "line": 3286,
   "file": "api/server.py"
  },
  {
+  "text": "Choose a valid report subject.",
+  "line": 3331,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Global reports must identify a Stoat user.",
+  "line": 3333,
+  "file": "api/server.py"
+ },
+ {
+  "text": "A reason between 3 and 2,000 characters is required.",
+  "line": 3335,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Report evidence or subject details are too long.",
+  "line": 3337,
+  "file": "api/server.py"
+ },
+ {
+  "text": "A target user ID is required for member reports.",
+  "line": 3339,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Describe what you are reporting.",
+  "line": 3348,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Your browser could not be verified.",
+  "line": 3353,
+  "file": "api/server.py"
+ },
+ {
   "text": "Server reporting is no longer enabled for this server.",
-  "line": 3291,
+  "line": 3358,
   "file": "api/server.py"
  },
  {
   "text": "Anonymous reports are not enabled for this server.",
-  "line": 3295,
+  "line": 3362,
   "file": "api/server.py"
  },
  {
   "text": "Browser CAPTCHA was not completed successfully.",
-  "line": 3305,
+  "line": 3372,
   "file": "api/server.py"
  },
  {
   "text": "Maximum 5 attachments allowed.",
-  "line": 3311,
+  "line": 3378,
   "file": "api/server.py"
  },
  {
   "text": "Total attachments size must be under 8MB.",
-  "line": 3316,
-  "file": "api/server.py"
- },
- {
-  "text": "Report delivery is temporarily unavailable.",
-  "line": 3320,
-  "file": "api/server.py"
- },
- {
-  "text": "This report link was already used or has expired.",
-  "line": 3324,
-  "file": "api/server.py"
- },
- {
-  "text": "Report delivery failed. Please try again.",
   "line": 3383,
   "file": "api/server.py"
  },
  {
+  "text": "Report delivery is temporarily unavailable.",
+  "line": 3387,
+  "file": "api/server.py"
+ },
+ {
+  "text": "This report link was already used or has expired.",
+  "line": 3391,
+  "file": "api/server.py"
+ },
+ {
+  "text": "Report delivery failed. Please try again.",
+  "line": 3450,
+  "file": "api/server.py"
+ },
+ {
   "text": "Report receipt not found.",
-  "line": 3406,
+  "line": 3473,
   "file": "api/server.py"
  },
  {
   "text": "Too many report responses. Try again later.",
-  "line": 3422,
+  "line": 3489,
   "file": "api/server.py"
  },
  {
   "text": "This report is closed and no longer accepts responses.",
-  "line": 3429,
+  "line": 3496,
   "file": "api/server.py"
  },
  {
   "text": "This report has reached its follow-up message limit.",
-  "line": 3441,
+  "line": 3508,
   "file": "api/server.py"
  },
  {
   "text": "This report has reached its attachment limit.",
-  "line": 3443,
+  "line": 3510,
   "file": "api/server.py"
  },
  {
   "text": "This report has reached its evidence storage limit.",
-  "line": 3445,
+  "line": 3512,
   "file": "api/server.py"
  },
  {
+  "text": "Server",
+  "line": 62,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Members",
+  "line": 63,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Text channels",
+  "line": 64,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Voice channels",
+  "line": 65,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Change the server name, description, icon, banner and settings.",
+  "line": 71,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Change the permissions of roles and channels.",
+  "line": 72,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Add and remove custom emoji.",
+  "line": 74,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Remove members from the server. They can rejoin with an invite.",
+  "line": 75,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Ban members from the server.",
+  "line": 76,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Temporarily stop members from talking or reacting.",
+  "line": 77,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Give and remove roles for members below their own.",
+  "line": 78,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Change their own nickname.",
+  "line": 79,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Change or remove other members' nicknames.",
+  "line": 80,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Change their own server avatar.",
+  "line": 81,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Remove other members' server avatars.",
+  "line": 82,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "See channels and read what is in them.",
+  "line": 83,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Read earlier messages in a channel.",
+  "line": 84,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Send messages in text channels.",
+  "line": 85,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Send messages with embedded content and link previews.",
+  "line": 89,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Attach files, images and other media.",
+  "line": 90,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Send messages with a custom name and avatar.",
+  "line": 91,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Add reactions to messages.",
+  "line": 92,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Mention everyone and all online members.",
+  "line": 93,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Mention roles.",
+  "line": 94,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Join voice channels.",
+  "line": 95,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Talk in voice channels.",
+  "line": 96,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Share video and screens in voice channels.",
+  "line": 97,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Mute members with a lower rank in a voice channel.",
+  "line": 98,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Deafen members with a lower rank in a voice channel.",
+  "line": 99,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Move members between voice channels.",
+  "line": 100,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Hear other members in voice channels.",
+  "line": 101,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Choose the {0} permissions from the list.",
+  "line": 118,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "One of the permissions is not recognised.",
+  "line": 122,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A permission was listed twice.",
+  "line": 125,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Enter a role name.",
+  "line": 138,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A role name must be 1 to {0} characters.",
+  "line": 141,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A role name cannot contain control or invisible characters.",
+  "line": 143,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Use a colour like #7c3aed, a CSS colour name, or a linear, radial or conic gradient of two or more colours.",
+  "line": 171,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Colour channels go from 0 to 255.",
+  "line": 184,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A gradient angle goes from 0 to 360 degrees.",
+  "line": 239,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A gradient stop goes from 0% to 100%.",
+  "line": 255,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A role colour can be at most {0} characters. Use fewer gradient stops.",
+  "line": 263,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod has no role in this server. Give the Stoatmod bot a role in Stoat and place it above the roles you want to manage.",
+  "line": 460,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod's role is not above this role. Move the Stoatmod role higher in Stoat's role list to manage it.",
+  "line": 461,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod needs the Manage Roles permission to change roles.",
+  "line": 462,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod needs the Manage Permissions permission to change role permissions.",
+  "line": 463,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "You need the Manage Roles permission in this server, or to be its owner, to change roles here.",
+  "line": 464,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "You need the Manage Permissions permission in this server, or to be its owner, to change role permissions here.",
+  "line": 465,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "This role is not below your own highest role, so you cannot change it here.",
+  "line": 466,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "One of the fields is not recognised.",
+  "line": 487,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Choose whether the role is shown separately.",
+  "line": 508,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Send both the allowed and the denied permissions.",
+  "line": 515,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A permission cannot be both allowed and denied.",
+  "line": 519,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "There are no changes to save.",
+  "line": 533,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod and you can only grant permissions you both have. Not available to grant: {0}.",
+  "line": 545,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Send the new role order.",
+  "line": 552,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "The role order is not valid.",
+  "line": 555,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "The role list changed. Reload the roles and try again.",
+  "line": 561,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "The role order has not changed.",
+  "line": 563,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoat cannot reorder these roles from here because the ranks above Stoatmod are not in a simple sequence. Reorder them once in Stoat's own role settings, then try again.",
+  "line": 568,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod does not have the permission Stoat requires for this change.",
+  "line": 585,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoat does not let Stoatmod grant permissions that Stoatmod does not have itself.",
+  "line": 586,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "That change would stop Stoatmod from seeing channels, so Stoat refused it.",
+  "line": 587,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "This server has reached Stoat's limit for roles.",
+  "line": 588,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoat rejected one of the values.",
+  "line": 589,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "That role no longer exists in the server.",
+  "line": 590,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod could not sign in to Stoat. Try again shortly.",
+  "line": 591,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Role management is not available right now.",
+  "line": 647,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Stoatmod is not in this server any more.",
+  "line": 765,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "That role does not exist in this server.",
+  "line": 984,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Some changes were saved, but not all. {0}",
+  "line": 1014,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "A JSON object with a name is required.",
+  "line": 1043,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "Type the role name exactly to confirm that you want to delete it.",
+  "line": 1095,
+  "file": "api/role_manager.py"
+ },
+ {
+  "text": "This role is used by {0}. Remove it there first, then delete the role.",
+  "line": 1099,
+  "file": "api/role_manager.py"
+ },
+ {
   "text": "Server is unavailable",
-  "line": 742,
+  "line": 806,
   "file": "bot.py"
  },
  {
   "text": "The server blacklist entry is unavailable.",
-  "line": 788,
+  "line": 852,
   "file": "bot.py"
  },
  {
   "text": "The admin account no longer exists.",
-  "line": 814,
+  "line": 878,
   "file": "bot.py"
  },
  {
   "text": "Alt-account detection has been removed",
-  "line": 954,
+  "line": 1018,
   "file": "bot.py"
  },
  {
   "text": "Elevated members cannot be warned",
-  "line": 959,
+  "line": 1029,
   "file": "bot.py"
  },
  {
   "text": "Elevated members cannot be muted",
-  "line": 1006,
+  "line": 1076,
   "file": "bot.py"
  },
  {
   "text": "Missing Timeout Members permission",
-  "line": 1008,
+  "line": 1078,
+  "file": "bot.py"
+ },
+ {
+  "text": "Elevated members cannot be kicked",
+  "line": 1086,
   "file": "bot.py"
  },
  {
   "text": "Missing Kick Members permission",
-  "line": 1016,
+  "line": 1088,
+  "file": "bot.py"
+ },
+ {
+  "text": "Elevated members cannot be banned",
+  "line": 1103,
   "file": "bot.py"
  },
  {
   "text": "Missing Ban Members permission",
-  "line": 1028,
+  "line": 1105,
   "file": "bot.py"
  },
  {
   "text": "Unsupported moderation action",
-  "line": 1036,
+  "line": 1113,
   "file": "bot.py"
  },
  {
   "text": "Poll is unavailable or already closed",
-  "line": 1070,
+  "line": 1147,
   "file": "bot.py"
  },
  {
   "text": "Poll is unavailable",
-  "line": 1140,
+  "line": 1217,
   "file": "bot.py"
  },
  {
   "text": "Poll message details are missing",
-  "line": 1183,
+  "line": 1260,
   "file": "bot.py"
  },
  {
   "text": "Server report is unavailable",
-  "line": 1270,
+  "line": 1347,
   "file": "bot.py"
  },
  {
   "text": "Report is unavailable",
-  "line": 1307,
+  "line": 1384,
   "file": "bot.py"
  },
  {
   "text": "Appeal is unavailable",
-  "line": 1333,
+  "line": 1410,
   "file": "bot.py"
  },
  {
   "text": "The bot cannot be globally banned",
-  "line": 1688,
+  "line": 1765,
   "file": "bot.py"
  },
  {
   "text": "Automatic appeal decision is unavailable",
-  "line": 1787,
+  "line": 1864,
   "file": "bot.py"
  },
  {
   "text": "Global bans are not eligible for appeals",
-  "line": 1812,
+  "line": 1889,
   "file": "bot.py"
  },
  {
   "text": "Appeal is unavailable in this server",
-  "line": 1814,
+  "line": 1891,
   "file": "bot.py"
  },
  {
   "text": "Appeal automatically rejected",
-  "line": 1861,
+  "line": 1938,
   "file": "bot.py"
  },
  {
   "text": "Unknown dashboard action",
-  "line": 1894,
+  "line": 1971,
   "file": "bot.py"
  },
  {
   "text": "Credential delivery failed or was replaced. Access remains disabled.",
-  "line": 1900,
+  "line": 1977,
   "file": "bot.py"
  },
  {
   "text": "Missing Manage Messages permission",
-  "line": 2244,
+  "line": 2321,
   "file": "bot.py"
  },
  {
   "text": "Elevated members are exempt from automation warnings",
-  "line": 2252,
+  "line": 2329,
   "file": "bot.py"
  },
  {
   "text": "Elevated members are exempt from automation timeouts",
-  "line": 2266,
+  "line": 2343,
   "file": "bot.py"
  },
  {
   "text": "Unsupported automation action: {0}",
-  "line": 2282,
+  "line": 2359,
   "file": "bot.py"
  },
  {
   "text": "Mute duration must be greater than zero and at most 4 weeks.",
-  "line": 2550,
+  "line": 2660,
   "file": "bot.py"
  },
  {
   "text": "Put one duration before or after the reason, not at both ends.",
-  "line": 2554,
+  "line": 2664,
   "file": "bot.py"
  },
  {
   "text": "Use a duration such as 25m, 2h, 1h30m, or 25 minutes (maximum 4 weeks).",
-  "line": 2559,
+  "line": 2669,
   "file": "bot.py"
  },
  {
   "text": "A reason is required. Add it before or after the duration.",
-  "line": 2562,
+  "line": 2672,
+  "file": "bot.py"
+ },
+ {
+  "text": "Channel moved",
+  "line": 3451,
+  "file": "bot.py"
+ },
+ {
+  "text": "Category moved",
+  "line": 3453,
+  "file": "bot.py"
+ },
+ {
+  "text": "Channels moved",
+  "line": 3455,
   "file": "bot.py"
  },
  {
   "text": "Report has not been reviewed",
-  "line": 4394,
+  "line": 4667,
   "file": "bot.py"
  },
  {
   "text": "The reporter could not be reached by direct message.",
-  "line": 4436,
+  "line": 4709,
   "file": "bot.py"
  },
  {
   "text": "**User:** `{0}` **Reason:** {1}",
-  "line": 4801,
+  "line": 5108,
   "file": "bot.py"
  },
  {
   "text": "Automatic {0} moderation: {1}",
-  "line": 5054,
+  "line": 5361,
+  "file": "bot.py"
+ },
+ {
+  "text": "The dashboard user could not be identified",
+  "line": 5846,
+  "file": "bot.py"
+ },
+ {
+  "text": "Your server permissions could not be verified",
+  "line": 5852,
+  "file": "bot.py"
+ },
+ {
+  "text": "You must be a member of this server to moderate members",
+  "line": 5854,
   "file": "bot.py"
  },
  {
   "text": "No moderation log channel is configured",
-  "line": 5699,
+  "line": 6174,
   "file": "bot.py"
  },
  {
   "text": "Server owner is unavailable",
-  "line": 6387,
+  "line": 6891,
   "file": "bot.py"
  },
  {
   "text": "Moderation log channel is unavailable",
-  "line": 6392,
+  "line": 6896,
   "file": "bot.py"
  },
  {
   "text": "I do not recognise `{0}`.",
-  "line": 7827,
+  "line": 8331,
   "file": "bot.py"
  },
  {
   "text": "That user has no application in this server.",
-  "line": 7876,
+  "line": 8380,
   "file": "bot.py"
  },
  {
   "text": "**Action:** {0} **Role:** {1} (`{2}`)",
-  "line": 8407,
+  "line": 8932,
   "file": "bot.py"
  },
  {
   "text": "Warning escalation policy updated",
-  "line": 9168,
+  "line": 9693,
   "file": "bot.py"
  },
  {
   "text": "Warning escalation policy reset",
-  "line": 9172,
+  "line": 9697,
   "file": "bot.py"
  },
  {
   "text": "Automatic content moderation:",
-  "line": 10187,
+  "line": 10712,
   "file": "bot.py"
  },
  {
@@ -1151,6 +1561,11 @@
  },
  {
   "text": "reset nicknames caught by nickname protection",
+  "line": 0,
+  "file": "bot.py"
+ },
+ {
+  "text": "show who moved or deleted channels and changed nicknames in the log channel",
   "line": 0,
   "file": "bot.py"
  }

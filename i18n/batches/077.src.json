@@ -1,0 +1,7 @@
+[
+ "Because of a hardware problem at the provider that hosts our AI server, the AI is running in a backup mode: messages are still being checked, but images aren't being checked right now.",
+ "AI moderation is running in text-only mode",
+ "Messages are still being checked by AI, but images aren't being checked right now while the AI runs in backup mode.",
+ "Commands, link protection, join protection and the dashboard keep working. This notice updates itself and disappears as soon as image checks are back.",
+ "Text-only scanning: messages are being checked by AI, but image checks are paused while the AI runs in backup mode."
+]
