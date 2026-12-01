@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { maintenanceDayStart, plannedMaintenance } from "./content/maintenance";
+import { maintenanceDayStart, maintenanceNoticeStart, plannedMaintenance } from "./content/maintenance";
 
-/** Shows planned maintenance in the server dashboard on the day it happens (UTC) until it ends, linking to the status page. */
+/** Shows planned maintenance in the server dashboard from its notice time (default: the day it happens, UTC) until it ends, linking to the status page. */
 export function MaintenanceBanner() {
   const [now, setNow] = useState<number | null>(null);
   useEffect(() => {
@@ -13,9 +13,10 @@ export function MaintenanceBanner() {
     return () => { window.clearTimeout(initial); window.clearInterval(timer); };
   }, []);
   if (now === null) return null;
-  const active = plannedMaintenance.filter((item) => now >= maintenanceDayStart(item) && now < Date.parse(item.ends));
+  const active = plannedMaintenance.filter((item) => now >= maintenanceNoticeStart(item) && now < Date.parse(item.ends));
   return <>{active.map((item) => {
     const started = now >= Date.parse(item.starts);
-    return <aside className="dashboard-global-announcement dashboard-maintenance" role="status" aria-label="Planned maintenance" key={item.id}><div><span aria-hidden="true">!</span><div><p className="eyebrow">{started ? "Maintenance in progress" : "Planned maintenance today"}</p><h2>{item.title}</h2><p><strong>{item.when}</strong></p><p>{item.impact}</p><a href="/status">See live status →</a></div></div></aside>;
+    const today = now >= maintenanceDayStart(item);
+    return <aside className="dashboard-global-announcement dashboard-maintenance" role="status" aria-label="Planned maintenance" key={item.id}><div><span aria-hidden="true">!</span><div><p className="eyebrow">{started ? "Maintenance in progress" : today ? "Planned maintenance today" : "Upcoming planned maintenance"}</p><h2>{item.title}</h2><p><strong>{item.when}</strong></p><p>{item.impact}</p><a href="/status">See live status →</a></div></div></aside>;
   })}</>;
 }
