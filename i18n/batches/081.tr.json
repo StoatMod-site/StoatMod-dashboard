@@ -1,0 +1,5 @@
+[
+  ["Les salons grisés n'ont pas les autorisations dont Stoatmod a besoin pour publier et gérer un panneau. Après les avoir modifiées dans Stoat, utilisez Actualiser les options du serveur.", "Os canais a cinzento não têm as permissões de que o Stoatmod precisa para publicar e gerir um painel. Depois de as alterar no Stoat, use Atualizar as opções do servidor.", "Los canales en gris no tienen los permisos que Stoatmod necesita para publicar y gestionar un panel. Después de cambiarlos en Stoat, usa Actualizar las opciones del servidor."],
+  ["# {=0} — Stoatmod a besoin de {=1} ici", "# {=0} — o Stoatmod precisa de {=1} aqui", "# {=0} — Stoatmod necesita {=1} aquí"],
+  ["Stoatmod ne peut pas publier de panneau dans ce salon. Accordez-lui {=0} dans ce salon.", "O Stoatmod não pode publicar um painel neste canal. Conceda-lhe {=0} nesse canal.", "Stoatmod no puede publicar un panel en este canal. Concédele {=0} en ese canal."]
+]

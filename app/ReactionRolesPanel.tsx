@@ -9,7 +9,7 @@ import styles from "./ReactionRolesPanel.module.css";
 type Option = {emoji:string;role_id:string;label:string};
 type Config = {title:string;description:string;color:string;footer:string;channel_id:string;mode:"multiple"|"single"|"keep";options:Option[]};
 type Panel = {id:string;config:Config;revision:number;status:string;error:string|null;message_id:string|null;published_channel_id:string|null};
-type Directory = {channels:{id:string;name:string}[];roles:{id:string;name:string;assignable:boolean;reason:string|null}[];emojis:{id:string;name:string}[];updated_at:string};
+type Directory = {channels:{id:string;name:string;missing?:string[]}[];roles:{id:string;name:string;assignable:boolean;reason:string|null}[];emojis:{id:string;name:string}[];updated_at:string};
 type Response = {panels:Panel[];directory:Directory|null};
 type Preview = {embed:{title:string;description:string;color:string};publish_error:string|null};
 const EmojiPicker=lazy(()=>import("emoji-picker-react"));
@@ -70,7 +70,7 @@ export function ReactionRolesPanel(){
         {current?.error&&<p className={styles.error} role="alert">{current.error}</p>}
         {!directory&&<p role="status">Loading server roles, channels and emojis. If they do not appear, use Refresh server options and check that Stoatmod is connected.</p>}
         <fieldset disabled={busy||pending||!directory||current?.status==="deleted"}>
-          <label>Channel<select value={draft.channel_id} disabled={Boolean(current?.message_id)} onChange={event=>setDraft({...draft,channel_id:event.target.value})}><option value="">Choose a channel</option>{directory?.channels.map(item=><option value={item.id} key={item.id}># {item.name}</option>)}</select></label>
+          <label>Channel<select value={draft.channel_id} disabled={Boolean(current?.message_id)} onChange={event=>setDraft({...draft,channel_id:event.target.value})}><option value="">Choose a channel</option>{directory?.channels.map(item=>item.missing?.length?<option value={item.id} key={item.id} disabled>{`# ${item.name} — Stoatmod needs ${item.missing.join(", ")} here`}</option>:<option value={item.id} key={item.id}># {item.name}</option>)}</select></label>{directory?.channels.some(item=>item.missing?.length)&&<p className={styles.hint}>Greyed-out channels are missing permissions Stoatmod needs to post and run a panel. After changing them in Stoat, use Refresh server options.</p>}
           <label>Embed title<input value={draft.title} maxLength={100} onChange={event=>setDraft({...draft,title:event.target.value})}/></label>
           <label>Description<textarea value={draft.description} maxLength={1000} rows={3} onChange={event=>setDraft({...draft,description:event.target.value})}/></label>
           <div className={styles.pair}><label>Accent colour<input type="color" value={draft.color} onChange={event=>setDraft({...draft,color:event.target.value})}/></label><label>Selection mode<select value={draft.mode} onChange={event=>setDraft({...draft,mode:event.target.value as Config["mode"]})}><option value="multiple">Multiple roles</option><option value="single">One role per message</option><option value="keep">Keep after selection</option></select></label></div>

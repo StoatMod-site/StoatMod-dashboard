@@ -1,0 +1,5 @@
+[
+ "Greyed-out channels are missing permissions Stoatmod needs to post and run a panel. After changing them in Stoat, use Refresh server options.",
+ "# {=0} — Stoatmod needs {=1} here",
+ "Stoatmod can't post a panel in this channel. Give it {=0} there."
+]
