@@ -34,7 +34,7 @@ export const publicCommands = [
   ["~categories disable CATEGORY", "Disable a supported category where permitted."],
   ["~categories reset", "Restore default category state."],
   ["~join-protection enable|disable|status", "Manage new-account verification."],
-  ["~bypass USER_ID REASON", "Release one pending verification restriction after review."],
+  ["~bypass USER_ID [REASON]", "Release one member from pending verification and the new-member link and attachment limits after review."],
   ["~nickname-protection enable|disable|status", "Manage username and nickname checks."],
   ["~link-protection enable|disable|status", "Manage the broad external-link filter."],
   ["~spam-detection enable|disable|status", "Manage spam and mass-mention detection."],

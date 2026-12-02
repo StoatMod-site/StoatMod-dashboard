@@ -1,0 +1,5 @@
+[
+ "Release one member from pending verification and the new-member link and attachment limits after review.",
+ "Release one member from verification and the new-member link and attachment limits after moderator review. Add a reason to record why. Replace USER_ID before sending.",
+ "Durations support 25m, 2h, 1h30m and 25 minutes, up to four weeks. Unmute, unban, warn, kick, ban and application decisions also require a reason; verification bypass and case removal do not."
+]

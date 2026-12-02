@@ -1246,262 +1246,267 @@
  },
  {
   "text": "Server is unavailable",
-  "line": 806,
+  "line": 812,
   "file": "bot.py"
  },
  {
   "text": "The server blacklist entry is unavailable.",
-  "line": 852,
+  "line": 858,
   "file": "bot.py"
  },
  {
   "text": "The admin account no longer exists.",
-  "line": 878,
+  "line": 884,
   "file": "bot.py"
  },
  {
   "text": "Alt-account detection has been removed",
-  "line": 1018,
+  "line": 1024,
   "file": "bot.py"
  },
  {
   "text": "Elevated members cannot be warned",
-  "line": 1029,
+  "line": 1035,
   "file": "bot.py"
  },
  {
   "text": "Elevated members cannot be muted",
-  "line": 1076,
+  "line": 1082,
   "file": "bot.py"
  },
  {
   "text": "Missing Timeout Members permission",
-  "line": 1078,
+  "line": 1084,
   "file": "bot.py"
  },
  {
   "text": "Elevated members cannot be kicked",
-  "line": 1086,
+  "line": 1092,
   "file": "bot.py"
  },
  {
   "text": "Missing Kick Members permission",
-  "line": 1088,
+  "line": 1094,
   "file": "bot.py"
  },
  {
   "text": "Elevated members cannot be banned",
-  "line": 1103,
+  "line": 1109,
   "file": "bot.py"
  },
  {
   "text": "Missing Ban Members permission",
-  "line": 1105,
+  "line": 1111,
   "file": "bot.py"
  },
  {
   "text": "Unsupported moderation action",
-  "line": 1113,
+  "line": 1119,
   "file": "bot.py"
  },
  {
   "text": "Poll is unavailable or already closed",
-  "line": 1147,
+  "line": 1153,
   "file": "bot.py"
  },
  {
   "text": "Poll is unavailable",
-  "line": 1217,
+  "line": 1223,
   "file": "bot.py"
  },
  {
   "text": "Poll message details are missing",
-  "line": 1260,
+  "line": 1266,
   "file": "bot.py"
  },
  {
   "text": "Server report is unavailable",
-  "line": 1347,
+  "line": 1353,
   "file": "bot.py"
  },
  {
   "text": "Report is unavailable",
-  "line": 1384,
+  "line": 1390,
   "file": "bot.py"
  },
  {
   "text": "Appeal is unavailable",
-  "line": 1410,
+  "line": 1416,
   "file": "bot.py"
  },
  {
   "text": "The bot cannot be globally banned",
-  "line": 1765,
+  "line": 1771,
   "file": "bot.py"
  },
  {
   "text": "Automatic appeal decision is unavailable",
-  "line": 1864,
+  "line": 1870,
   "file": "bot.py"
  },
  {
   "text": "Global bans are not eligible for appeals",
-  "line": 1889,
+  "line": 1895,
   "file": "bot.py"
  },
  {
   "text": "Appeal is unavailable in this server",
-  "line": 1891,
+  "line": 1897,
   "file": "bot.py"
  },
  {
   "text": "Appeal automatically rejected",
-  "line": 1938,
+  "line": 1944,
   "file": "bot.py"
  },
  {
   "text": "Unknown dashboard action",
-  "line": 1971,
-  "file": "bot.py"
- },
- {
-  "text": "Credential delivery failed or was replaced. Access remains disabled.",
   "line": 1977,
   "file": "bot.py"
  },
  {
+  "text": "Credential delivery failed or was replaced. Access remains disabled.",
+  "line": 1983,
+  "file": "bot.py"
+ },
+ {
   "text": "Missing Manage Messages permission",
-  "line": 2321,
+  "line": 2327,
   "file": "bot.py"
  },
  {
   "text": "Elevated members are exempt from automation warnings",
-  "line": 2329,
+  "line": 2335,
   "file": "bot.py"
  },
  {
   "text": "Elevated members are exempt from automation timeouts",
-  "line": 2343,
+  "line": 2349,
   "file": "bot.py"
  },
  {
   "text": "Unsupported automation action: {0}",
-  "line": 2359,
+  "line": 2365,
   "file": "bot.py"
  },
  {
   "text": "Mute duration must be greater than zero and at most 4 weeks.",
-  "line": 2660,
+  "line": 2666,
   "file": "bot.py"
  },
  {
   "text": "Put one duration before or after the reason, not at both ends.",
-  "line": 2664,
+  "line": 2670,
   "file": "bot.py"
  },
  {
   "text": "Use a duration such as 25m, 2h, 1h30m, or 25 minutes (maximum 4 weeks).",
-  "line": 2669,
+  "line": 2675,
   "file": "bot.py"
  },
  {
   "text": "A reason is required. Add it before or after the duration.",
-  "line": 2672,
+  "line": 2678,
   "file": "bot.py"
  },
  {
   "text": "Channel moved",
-  "line": 3451,
+  "line": 3457,
   "file": "bot.py"
  },
  {
   "text": "Category moved",
-  "line": 3453,
+  "line": 3459,
   "file": "bot.py"
  },
  {
   "text": "Channels moved",
-  "line": 3455,
+  "line": 3461,
   "file": "bot.py"
  },
  {
   "text": "Report has not been reviewed",
-  "line": 4667,
+  "line": 4673,
   "file": "bot.py"
  },
  {
   "text": "The reporter could not be reached by direct message.",
-  "line": 4709,
+  "line": 4715,
   "file": "bot.py"
  },
  {
   "text": "**User:** `{0}` **Reason:** {1}",
-  "line": 5108,
+  "line": 5114,
   "file": "bot.py"
  },
  {
   "text": "Automatic {0} moderation: {1}",
-  "line": 5361,
+  "line": 5367,
   "file": "bot.py"
  },
  {
   "text": "The dashboard user could not be identified",
-  "line": 5846,
-  "file": "bot.py"
- },
- {
-  "text": "Your server permissions could not be verified",
   "line": 5852,
   "file": "bot.py"
  },
  {
+  "text": "Your server permissions could not be verified",
+  "line": 5858,
+  "file": "bot.py"
+ },
+ {
   "text": "You must be a member of this server to moderate members",
-  "line": 5854,
+  "line": 5860,
   "file": "bot.py"
  },
  {
   "text": "No moderation log channel is configured",
-  "line": 6174,
+  "line": 6180,
   "file": "bot.py"
  },
  {
   "text": "Server owner is unavailable",
-  "line": 6891,
+  "line": 6897,
   "file": "bot.py"
  },
  {
   "text": "Moderation log channel is unavailable",
-  "line": 6896,
+  "line": 6902,
   "file": "bot.py"
  },
  {
   "text": "I do not recognise `{0}`.",
-  "line": 8331,
+  "line": 8337,
   "file": "bot.py"
  },
  {
   "text": "That user has no application in this server.",
-  "line": 8380,
+  "line": 8386,
   "file": "bot.py"
  },
  {
   "text": "**Action:** {0} **Role:** {1} (`{2}`)",
-  "line": 8932,
+  "line": 8938,
+  "file": "bot.py"
+ },
+ {
+  "text": "Join protection bypassed",
+  "line": 9053,
   "file": "bot.py"
  },
  {
   "text": "Warning escalation policy updated",
-  "line": 9693,
+  "line": 9736,
   "file": "bot.py"
  },
  {
   "text": "Warning escalation policy reset",
-  "line": 9697,
+  "line": 9740,
   "file": "bot.py"
  },
  {
   "text": "Automatic content moderation:",
-  "line": 10712,
+  "line": 10755,
   "file": "bot.py"
  },
  {

@@ -19,13 +19,17 @@ test("every published moderation example includes its required reason", async ()
       examples.push(...(section.steps || []).flatMap(({ command }) => command ? [command] : []));
     }
   }
-  const actions = new Set(["~approve", "~deny", "~warn", "~mute", "~unmute", "~kick", "~ban", "~unban", "~bypass"]);
+  const actions = new Set(["~approve", "~deny", "~warn", "~mute", "~unmute", "~kick", "~ban", "~unban"]);
   for (const command of examples) {
     if (!actions.has(command.split(" ")[0])) continue;
     assert.doesNotMatch(command, /\[REASON\]/, command);
     assert.ok(command.split(/\s+/).length >= 3, `Missing reason: ${command}`);
     assert.doesNotMatch(command, /\[DURATION\]$/, `Missing mute reason: ${command}`);
   }
+  // ~bypass takes an optional reason, so its examples show it in brackets.
+  const bypass = examples.filter((command) => command.startsWith("~bypass "));
+  assert.ok(bypass.length > 0);
+  for (const command of bypass) assert.match(command, /^~bypass USER_ID \[REASON\]$/, command);
   assert.ok(publicCommands.some(([command]) => command === "~unban USER_ID REASON"));
   assert.ok(publicCommands.some(([command]) => command === "~remove CASE_ID"));
   const actionsGuide = JSON.stringify(documentationPages["moderation-actions"]);
