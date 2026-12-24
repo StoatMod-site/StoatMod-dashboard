@@ -35,8 +35,8 @@ export function MarketingPage({ initialStats, trustedServers }: { initialStats: 
         <div className="hero-orbit" aria-hidden="true"><span /><span /><span /></div>
         <div className="hero-copy-public">
           <div className="live-count"><i /> {stats ? <><strong>{stats.server_count.toLocaleString()}</strong> {stats.server_count === 1 ? "server" : "servers"} sharing public totals</> : <>Public network totals unavailable</>}</div>
-          <p className="eyebrow">Moderation bot for Stoat servers</p>
-          <h1>Automod and moderation.<br /><em>Built for Stoat servers.</em></h1>
+          <p className="eyebrow">Open-source automod for Stoat</p>
+          <h1>The moderation bot<br /><em>built for Stoat servers.</em></h1>
           <p className="hero-lede">Keep spam in check, make moderation decisions clear and give your team the context to act. One Stoat bot, with protections you control.</p>
           <div className="hero-actions">
             <a className="button-light" href={siteConfig.inviteUrl} target="_blank" rel="noopener noreferrer">Add Stoatmod to your server <span>↗</span></a>
@@ -104,6 +104,7 @@ export function MarketingPage({ initialStats, trustedServers }: { initialStats: 
         <details open><summary>What can Stoatmod protect?<span aria-hidden="true">＋</span></summary><p>Depending on your configuration, Stoatmod can check moderation categories, spam, mass mentions, external links, uploaded images, usernames, nicknames and new accounts. <a href="/features">Compare the available protections.</a></p></details>
         <details><summary>How do I set up Stoatmod?<span aria-hidden="true">＋</span></summary><p>Add the bot to your Stoat server, check its permissions and role position, then choose the protections your community needs. <a href="/guides/how-to-set-up-stoatmod">Follow the step-by-step setup guide.</a></p></details>
         <details><summary>Can moderators review automatic decisions?<span aria-hidden="true">＋</span></summary><p>Warnings and eligible moderation actions can be recorded as cases with reasons and status. The dashboard and <a href="/features/appeals">appeal flow</a> give your team a structured review path.</p></details>
+        <details><summary>Does Stoatmod work on Revolt?<span aria-hidden="true">＋</span></summary><p>Yes. Stoat is the new name for Revolt, so it&apos;s the same platform. <a href="/stoat-bots">See more bots for Stoat servers.</a></p></details>
         <details><summary>Is Stoatmod open source?<span aria-hidden="true">＋</span></summary><p>Stoatmod&apos;s bot, dashboard API, website and server dashboard are open source under AGPL-3.0. The GitHub repositories include setup instructions for running your own instance. <a href="/about">View the source repositories</a>.</p></details>
       </div></section>
 

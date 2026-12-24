@@ -397,6 +397,7 @@ export default function ComparePage() {
                 <li key={item.need}><span>{item.need}</span><strong className={styles.pick}><BotLogo bot={item.pick} size={24} />{bots[item.pick].name}</strong></li>
               ))}
             </ul>
+            <p className={styles.moreBots}>Looking for music, roles or levels? <a href="/stoat-bots">Browse more Stoat bots.</a></p>
           </section>
 
           <section className={styles.section} id="method">

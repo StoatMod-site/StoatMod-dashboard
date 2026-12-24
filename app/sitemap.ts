@@ -10,7 +10,7 @@ import { absoluteUrl } from "./lib/site-config";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (isPrivatePreview()) return [];
   const core = [
-    { path: "/", updated: "2026-10-15" },
+    { path: "/", updated: "2026-12-24" },
     { path: "/features", updated: "2026-10-15" },
     { path: "/guides", updated: "2026-10-15" },
     { path: "/docs", updated: "2026-10-15" },
@@ -23,6 +23,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/privacy", updated: "2026-10-22" },
     { path: "/privacy-changes", updated: "2026-11-19" },
     { path: "/stoat-privacy", updated: "2026-11-19" },
+    { path: "/stoat-bots", updated: "2026-12-24" },
     { path: "/compare", updated: "2026-11-19", images: [absoluteUrl("/compare/og-stoat-bots-comparison.png")] },
     { path: "/status", updated: "2026-09-30" },
   ];

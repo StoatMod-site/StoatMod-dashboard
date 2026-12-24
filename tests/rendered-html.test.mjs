@@ -199,8 +199,9 @@ test("renders the Stoatmod public home page", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /<title>Stoatmod – Automod &amp; Moderation Bot for Stoat<\/title>/i);
-  assert.match(html, /Automod and moderation/i);
+  assert.match(html, /<title>Stoatmod – Stoat Moderation Bot with Automod<\/title>/i);
+  assert.match(html, /<h1>The moderation bot/i);
+  assert.match(html, /href="\/stoat-bots"/);
   assert.match(html, /Built for Stoat servers/i);
   assert.match(html, /https:\/\/stoat\.chat\/bot\/01KY6VVK6E7N1KFJVKK9YJ1KE1/);
   assert.match(html, /href="\/features\/automod"/i);
@@ -215,6 +216,24 @@ test("renders the Stoatmod public home page", async () => {
   assert.match(html, /name="robots" content="index, follow/i);
   assert.doesNotMatch(html, /saasbrowser/i);
   assert.doesNotMatch(html, /Your site is taking shape/i);
+});
+
+test("lists Stoat bots by server count and links each official profile", async () => {
+  const response = await render("/stoat-bots");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /<title>Stoat Bots: 22 Bots to Add to Your Stoat Server<\/title>/);
+  assert.match(html, /rel="canonical" href="https:\/\/modstoat\.site\/stoat-bots"/i);
+  assert.match(html, /name="robots" content="index, follow/i);
+  assert.match(html, /We make Stoatmod, one of the bots on this page/);
+  const lists = [...html.matchAll(/<ul class="[^"]*botList[^"]*">([\s\S]*?)<\/ul>/g)].map((match) => match[1]);
+  const profiles = lists.flatMap((list) => [...list.matchAll(/href="https:\/\/stoat\.chat\/bot\/([0-9A-Z]{26})"/g)].map((match) => match[1]));
+  assert.equal(new Set(profiles).size, 22);
+  for (const list of lists) {
+    const counts = [...list.replaceAll("<!-- -->", "").matchAll(/<span>([\d,]+) servers<\/span>/g)].map((match) => Number(match[1].replaceAll(",", "")));
+    assert.ok(counts.length > 0);
+    assert.deepEqual(counts, [...counts].sort((a, b) => b - a));
+  }
 });
 
 test("initializes the theme in the head before any page content", async () => {

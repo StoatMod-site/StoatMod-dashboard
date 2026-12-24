@@ -4,8 +4,8 @@ import { discoveryServerSlug, getPublicDiscoveryResult, getPublicStats } from ".
 import { buildMetadata } from "./lib/seo";
 import { organizationSchema, softwareSchema, webPageSchema, websiteSchema } from "./lib/schema";
 
-const title = "Stoatmod – Automod & Moderation Bot for Stoat";
-const description = "Keep your Stoat server safe with configurable automod, spam protection, moderation cases and appeals. Add Stoatmod and set up the protections your team needs.";
+const title = "Stoatmod – Stoat Moderation Bot with Automod";
+const description = "Stoatmod is a moderation bot for Stoat (formerly Revolt) with automod, spam protection, cases and appeals. Add it to your server and set your own rules.";
 
 export const metadata = buildMetadata({ title, description, path: "/" });
 
