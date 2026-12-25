@@ -1,5 +1,6 @@
 "use client";
 
+import { ExploreMore } from "./ExploreMore";
 import { PublicFooter } from "./PublicFooter";
 import { useMemo, useState } from "react";
 import { publicCommands } from "./content/commands";
@@ -34,6 +35,7 @@ export function DocsPage({ guides }: { guides: { href: string; title: string; de
         <section id="commands"><p className="section-number">03 / COMMAND REFERENCE</p><div className="docs-section-heading"><div><h2>Every public command</h2><p>Copy server, channel, role, user and case IDs directly from Stoat. Toggle commands use <code>enable</code>, <code>disable</code> or <code>status</code>.</p></div><label><span>Search commands</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Try auto-role…" /></label></div><div className="command-list">{filtered.map(([command, description]) => <div key={command}><code>{command}</code><p>{tr(locale, description)}</p></div>)}{!filtered.length && <p className="docs-empty">No command matches “{query}”.</p>}</div></section>
       </article>
     </div>
+    <ExploreMore current="/docs" />
     <LocaleSelector />
     <PublicFooter />
   </main>;

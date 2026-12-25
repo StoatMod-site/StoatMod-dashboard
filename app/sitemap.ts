@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { allContentPages } from "./content";
+import { SECTION_LINKS_UPDATED, sectionLinks } from "./content/section-links";
 import { CATEGORY_INDEX_MINIMUM, categoryReplacingTag, discoveryCategories, serversInCategory } from "./lib/discovery-catalog";
 import { discoveryOgPath, serverOgUrl } from "./lib/discovery-seo";
 import { getRequiredPublicDiscovery } from "./lib/public-data.server";
@@ -27,7 +28,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/compare", updated: "2026-11-19", images: [absoluteUrl("/compare/og-stoat-bots-comparison.png")] },
     { path: "/status", updated: "2026-09-30" },
   ];
-  const content = allContentPages().map(({ href, page }) => ({ path: href, updated: page.updated }));
+  const content = allContentPages().map(({ href, page }) => ({
+    path: href,
+    updated: sectionLinks[href] && page.updated < SECTION_LINKS_UPDATED ? SECTION_LINKS_UPDATED : page.updated,
+  }));
   const dynamic: { path: string; updated?: string; images?: string[] }[] = [];
   const servers = await getRequiredPublicDiscovery();
   for (const server of servers) {

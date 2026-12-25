@@ -1,0 +1,12 @@
+.explore{box-sizing:border-box;max-width:var(--public-width,1232px);margin:0 auto 40px;padding:40px var(--public-gutter,24px) 0}
+.inset{max-width:none;padding-inline:0}
+.explore h2{margin:0 0 20px;color:var(--ink);font-size:24px;font-weight:620;line-height:1.1;letter-spacing:-.045em}
+.explore ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.explore li{display:flex;min-width:0;margin:0;padding:0}
+.explore a{display:flex;flex:1;min-width:0;flex-direction:column;gap:8px;padding:20px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none}
+.explore a:hover{border-color:var(--ink)}
+.explore a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.explore strong{font-size:15px;font-weight:600;line-height:1.4;letter-spacing:-.02em;overflow-wrap:anywhere}
+.explore span{color:var(--muted);font-size:13px;line-height:1.6}
+@media(max-width:900px){.explore ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.explore{padding-top:32px}.explore ul{grid-template-columns:1fr;gap:10px}.explore h2{font-size:22px}.explore a{padding:18px}}

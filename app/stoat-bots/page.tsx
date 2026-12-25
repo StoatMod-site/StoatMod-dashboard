@@ -1,5 +1,6 @@
 import { Breadcrumbs } from "../Breadcrumbs";
 import { JsonLd } from "../JsonLd";
+import { ExploreMore } from "../ExploreMore";
 import { PublicFooter } from "../PublicFooter";
 import { PublicPageHeading } from "../PublicPageHeading";
 import { SiteNav } from "../SiteNav";
@@ -186,6 +187,7 @@ export default function StoatBotsPage() {
           </section>
         </article>
       </div>
+      <ExploreMore current="/stoat-bots" />
       <PublicFooter description="Stoat automod, moderation statistics and accountable protection for healthier communities." />
     </main>
   );

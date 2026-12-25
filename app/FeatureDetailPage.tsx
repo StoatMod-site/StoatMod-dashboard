@@ -1,4 +1,5 @@
 import { Breadcrumbs } from "./Breadcrumbs";
+import { ExploreMore } from "./ExploreMore";
 import { FeatureCommand } from "./FeatureCommand";
 import { FeatureIcon } from "./FeatureIcon";
 import { JsonLd } from "./JsonLd";
@@ -50,6 +51,7 @@ export function FeatureDetailPage({ page }: { page: ContentPage }) {
         <article className={styles.detailArticle}>{page.sections.map((section, index) => <FeatureSection key={section.title} section={section} index={index}/>)}<footer className={styles.reviewDate}><time dateTime={page.updated}>Reviewed {reviewed}</time><a href={siteConfig.supportUrl}>Need a hand? Contact support ↗</a></footer></article>
       </div>
       {related.length > 0 && <section className={styles.related} aria-labelledby="related-title"><header className={styles.sectionHeading}><div><p className={styles.eyebrow}>Keep exploring</p><h2 id="related-title">Put it into practice.</h2></div><a className={styles.textLink} href="/features">All features <span aria-hidden="true">→</span></a></header><div>{related.map((item) => <a href={item.path} key={item.path}><span>{item.type}</span><h3>{item.title}</h3><b aria-hidden="true">↗</b></a>)}</div></section>}
+      <ExploreMore current={href} inset />
       <section className={styles.bottomCta}><div><p className={styles.eyebrow}>Make it part of your server</p><h2>Your community.<br/>Your configuration.</h2></div><div><a className={styles.primary} href={siteConfig.inviteUrl}>Add Stoatmod <span aria-hidden="true">↗</span></a><a href={feature.setup.href}>{feature.setup.label} →</a></div></section>
     </div><PublicFooter/>
   </main>;

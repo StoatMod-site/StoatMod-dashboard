@@ -1,4 +1,5 @@
 import { Breadcrumbs } from "../Breadcrumbs";
+import { ExploreMore } from "../ExploreMore";
 import { PublicFooter } from "../PublicFooter";
 import { OpenSourceCallout } from "../OpenSourceCallout";
 import { PublicPageHeading, PublicSummary } from "../PublicPageHeading";
@@ -436,6 +437,7 @@ export default function ComparePage() {
         </article>
       </div>
 
+      <ExploreMore current="/compare" />
       <PublicFooter description="Transparent moderation, clear deletion deadlines and real privacy choices." />
     </main>
   );
